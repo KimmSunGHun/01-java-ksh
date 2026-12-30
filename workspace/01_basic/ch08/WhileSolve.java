@@ -11,8 +11,7 @@ public class WhileSolve {
         // 이곳에 while 문을 작성하세요.
 
         while(i<=10){
-            sum = sum+i;
-            i++;
+            sum += i++;
         }
 
         System.out.println("1부터 10까지의 합: " + sum); // 55
