@@ -1,0 +1,15 @@
+package ch08;
+
+public class WhileDiceTest {
+    static void main(String[] args) {
+        int num = 0;    //주사위 숫자
+        int count = 0;  //던진 횟수
+
+        while (num != 6){
+            num = (int)(Math.random()*6)+1;
+            ++count;
+        }
+
+        System.out.println(count);
+    }
+}
